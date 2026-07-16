@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ismaile Rodrigues | Portfólio</title>
+    <meta name="description" content="Portfólio de Ismaile Rodrigues - Desenvolvedor Web">
+    
+    <!-- Tailwind CSS para Estilização Responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a; /* Fundo escuro moderno */
+            color: #f8fafc;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hover-scale {
+            transition: transform 0.2s ease-in-out;
+        }
+        .hover-scale:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col items-center py-10 px-4 sm:px-6">
+
+    <!-- Container Principal (Limitado em telas grandes para manter a estética de link na bio) -->
+    <main class="w-full max-w-2xl space-y-8">
+        
+        <!-- Header / Perfil -->
+        <header class="text-center space-y-4">
+            <!-- Foto de Perfil (Substitua o src se tiver uma foto sua) -->
+            <img src="assets/img/about/5.png" alt="Ismaile Rodrigues" class="w-32 h-32 mx-auto rounded-full object-cover border-4 border-blue-500 shadow-lg shadow-blue-500/20">
+            
+            <div>
+                <h1 class="text-3xl font-bold tracking-tight">Ismaile Rodrigues</h1>
+                <p class="text-blue-400 font-medium mt-1">Desenvolvedor Web | Estudante de ADS na Uninter</p>
+                <p class="text-slate-400 text-sm mt-2 flex items-center justify-center gap-1">
+                    <i class="fas fa-map-marker-alt"></i> Campo Largo, PR
+                </p>
+            </div>
+
+            <!-- Redes Sociais -->
+            <div class="flex justify-center gap-4 pt-2">
+                <a href="https://wa.me/5541997457028?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20seus%20serviços%20de%20criação%20de%20sites" target="_blank" class="w-12 h-12 rounded-full bg-green-500 hover:bg-green-600 flex items-center justify-center text-xl transition-colors shadow-lg">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/ismaile-rodrigues-082b56185/" target="_blank" class="w-12 h-12 rounded-full bg-blue-600 hover:bg-blue-700 flex items-center justify-center text-xl transition-colors shadow-lg">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://www.instagram.com/ismailepr?igsh=MTZ6NnJjdDgzNndvYw==" target="_blank" class="w-12 h-12 rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 hover:opacity-90 flex items-center justify-center text-xl transition-opacity shadow-lg">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </header>
+
+        <!-- Sobre Mim -->
+        <section class="glass-card rounded-2xl p-6 text-center shadow-xl">
+            <h2 class="text-xl font-semibold mb-3 border-b border-slate-600 pb-2 inline-block">Sobre Mim</h2>
+            <p class="text-slate-300 text-sm leading-relaxed">
+                Iniciei minha jornada no mundo da programação há cerca de 2 anos. Desde então, venho me dedicando diariamente a evoluir no ecossistema de desenvolvimento, com foco em tecnologias como <strong>JavaScript</strong> e <strong>Python</strong>. Gosto de unir criatividade com funcionalidade para construir projetos com qualidade e transparência, ajudando empresas a conquistarem sua presença digital com interfaces claras e responsivas.
+            </p>
+        </section>
+
+        <!-- Serviços Rápidos -->
+        <section>
+            <h2 class="text-xl font-semibold mb-4 pl-2 border-l-4 border-blue-500">O que eu faço</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="glass-card p-4 rounded-xl text-center hover-scale">
+                    <i class="fas fa-globe text-2xl text-blue-400 mb-2"></i>
+                    <h3 class="font-semibold text-sm">Sites Institucionais</h3>
+                    <p class="text-xs text-slate-400 mt-1">Presença online e credibilidade profissional.</p>
+                </div>
+                <div class="glass-card p-4 rounded-xl text-center hover-scale">
+                    <i class="fas fa-bullseye text-2xl text-blue-400 mb-2"></i>
+                    <h3 class="font-semibold text-sm">Landing Pages</h3>
+                    <p class="text-xs text-slate-400 mt-1">Páginas de alta conversão para campanhas.</p>
+                </div>
+                <div class="glass-card p-4 rounded-xl text-center hover-scale">
+                    <i class="fas fa-location-arrow text-2xl text-blue-400 mb-2"></i>
+                    <h3 class="font-semibold text-sm">Geolocalização</h3>
+                    <p class="text-xs text-slate-400 mt-1">Atração de clientes locais para seu negócio.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfólio (Grid de Projetos) -->
+        <section>
+            <h2 class="text-xl font-semibold mb-4 pl-2 border-l-4 border-blue-500">Meus Trabalhos</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                
+                <!-- Projeto 1 -->
+                <a href="https://www.donutstia.com.br/" target="_blank" class="block group relative overflow-hidden rounded-xl glass-card hover-scale">
+                    <img src="assets/img/portfolio/donuts.png" alt="DonutsTia" class="w-full h-40 object-cover opacity-80 group-hover:opacity-100 transition-opacity">
+                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-slate-900 to-transparent p-4">
+                        <h3 class="font-bold text-white text-lg">DonutsTia</h3>
+                        <p class="text-xs text-blue-300">Confeitaria • Visitar Site <i class="fas fa-external-link-alt text-[10px]"></i></p>
+                    </div>
+                </a>
+
+                <!-- Projeto 2 -->
+                <a href="https://house-toys.vercel.app" target="_blank" class="block group relative overflow-hidden rounded-xl glass-card hover-scale">
+                    <img src="assets/img/portfolio/toy.jpg" alt="House Toys" class="w-full h-40 object-cover opacity-80 group-hover:opacity-100 transition-opacity">
+                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-slate-900 to-transparent p-4">
+                        <h3 class="font-bold text-white text-lg">House Toys</h3>
+                        <p class="text-xs text-blue-300">Locação de Brinquedos • Visitar Site <i class="fas fa-external-link-alt text-[10px]"></i></p>
+                    </div>
+                </a>
+
+                <!-- Projeto 3 -->
+                <a href="https://barbearia-beta-tau.vercel.app/" target="_blank" class="block group relative overflow-hidden rounded-xl glass-card hover-scale">
+                    <img src="assets/img/portfolio/Beta.png" alt="Barbearia Beta" class="w-full h-40 object-cover opacity-80 group-hover:opacity-100 transition-opacity">
+                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-slate-900 to-transparent p-4">
+                        <h3 class="font-bold text-white text-lg">Barbearia Beta</h3>
+                        <p class="text-xs text-blue-300">Estética / Barbearia • Visitar Site <i class="fas fa-external-link-alt text-[10px]"></i></p>
+                    </div>
+                </a>
+
+                <!-- Projeto 4 -->
+                <a href="https://wr-locacao-servico.vercel.app/" target="_blank" class="block group relative overflow-hidden rounded-xl glass-card hover-scale">
+                    <img src="assets/img/portfolio/wr.PNG" alt="WR Locações" class="w-full h-40 object-cover opacity-80 group-hover:opacity-100 transition-opacity">
+                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-slate-900 to-transparent p-4">
+                        <h3 class="font-bold text-white text-lg">WR Locações</h3>
+                        <p class="text-xs text-blue-300">Metalúrgica • Visitar Site <i class="fas fa-external-link-alt text-[10px]"></i></p>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Formulário Rápido de Contato -->
+        <section class="glass-card rounded-2xl p-6 shadow-xl mt-8">
+            <h2 class="text-xl font-semibold mb-4 text-center">Vamos conversar?</h2>
+            <form action="https://formspree.io/f/mrbqkppw" method="POST" class="space-y-4">
+                <input type="text" name="name" placeholder="Seu Nome" required class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-blue-500 transition-colors">
+                <input type="email" name="email" placeholder="Seu Email" required class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-blue-500 transition-colors">
+                <textarea name="message" placeholder="Sua Mensagem..." rows="3" required class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-blue-500 transition-colors"></textarea>
+                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition-colors flex justify-center items-center gap-2">
+                    Enviar Mensagem <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </section>
+
+        <footer class="text-center text-slate-500 text-xs py-6">
+            <p>&copy; 2024 Ismaile Rodrigues. Todos os direitos reservados.</p>
+        </footer>
+
+    </main>
+</body>
+</html>
